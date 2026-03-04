@@ -1,0 +1,15 @@
+{
+  "name": "siliconsistemas",
+  "version": "1.0.0",
+  "description": "Silicon Sistemas - Landing Page",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/output.css --minify",
+    "dev:css": "tailwindcss -i ./src/input.css -o ./css/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}
